@@ -1,6 +1,9 @@
+
+***
 # PresscoIAPP
 
 ## Objetivo del proyecto 
+Realizar una aplicación web que apoye tanto a tutores/padres como docentes a llevar un adecuado seguimiento del aprendizaje de sus hijos en el preescolar, esto con el objetivo de poder incrementar el desempeño del menor y mantener actualizados a los padres de la evolución cognitiva de su pequeño.
 
 ## historia de usuario 
 1. Yo como maestro necesito autentificarme usando un usuario y contraseña para poder entrar al sistema
@@ -34,8 +37,8 @@
 * Villanueva Langarica Elva Dalí 16211348
 * Verdi Vega Evelin 14212265
 
-New page: HU1- Login (1 página por historia de usuario) 
+## Materia
+Gestión de Proyectos de Software
 
-Historia de usuario 
-
-Criterios de aceptación 
+## Docente
+Josue Miguel Flores Parra.
