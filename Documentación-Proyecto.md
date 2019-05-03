@@ -19,20 +19,20 @@
  
 8. Yo como persona a cargo del niño necesito un usuario y contraseña para poder entrar al sistema.
 
-9.Yo como persona a cargo del niño necesito poder ver el registro de actividades que ah realizado el niño.
+9. Yo como persona a cargo del niño necesito poder ver el registro de actividades que ah realizado el niño.
 
-10.Yo como maestro necesito un listado de los alumnos que han sido evaluados y los que hay por evaluar.
+10. Yo como maestro necesito un listado de los alumnos que han sido evaluados y los que hay por evaluar.
 
-11.Yo como maestro necesito editar la información del alumno para realizar actualizaciones en su información si es necesario.
+11. Yo como maestro necesito editar la información del alumno para realizar actualizaciones en su información si es necesario.
 
-12.Yo como maestro necesito editar la información del tutor para realizar actualizaciones en su información si es necesario.
+12. Yo como maestro necesito editar la información del tutor para realizar actualizaciones en su información si es necesario.
 
 ## Integrantes del equipo 
 * Aguilar Herrera Ivan Ignacio 14211999
 * Reyes González Rigoberto 14211469
 * Silva Bautista Alexis Eduardo 14211483
 * Villanueva Langarica Elva Dalí 16211348
-* Verdi Vega Evelin
+* Verdi Vega Evelin 14212265
 
 New page: HU1- Login (1 página por historia de usuario) 
 
